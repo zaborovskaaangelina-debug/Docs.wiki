@@ -1,119 +1,64 @@
-<div style="background: linear-gradient(135deg, #ffe6f0 0%, #ffffff 100%); padding: 30px; border-radius: 15px; border: 2px solid #ffb6c1; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+# 🤡 The Meme Vault: Хранилище Хаоса
 
-<center>
-  <h1 style="color: #d63384; font-size: 3em; margin-bottom: 5px;">✨ GlowUp: Мем-Галерея ✨</h1>
-  <h3 style="color: #8b5a6b; font-weight: 300; margin-top: 0;">Как мы делаем доставку косметики (и выживаем)</h3>
-  <hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, #d63384, transparent); width: 60%;">
-</center>
+> **Учебная работа по дисциплине «Программная инженерия»**
+> РТУ МИРЭА · Кафедра КБ-2 · 2024/25
 
-> **🎯 Дисклеймер:** Все совпадения с реальными разработчиками случайны. Галерея создана для поднятия боевого духа команды и борьбы с выгоранием.
-
-<br>
-
-## 📊 Дашборд Проекта
-
-<div style="display: flex; gap: 15px; justify-content: space-between; flex-wrap: wrap; margin-bottom: 20px;">
-
-  <div style="background: white; border-left: 5px solid #ff69b4; padding: 15px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); flex: 1; min-width: 150px;">
-    <span style="color: #a9a9a9; font-size: 0.8em; text-transform: uppercase;">Версия</span><br>
-    <strong style="color: #d63384; font-size: 1.5em;">v2.0.1</strong><br>
-    <span style="color: #28a745; font-size: 0.9em;">🟢 Stable</span>
-  </div>
-
-  <div style="background: white; border-left: 5px solid #ff69b4; padding: 15px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); flex: 1; min-width: 150px;">
-    <span style="color: #a9a9a9; font-size: 0.8em; text-transform: uppercase;">Спринт</span><br>
-    <strong style="color: #d63384; font-size: 1.5em;">#21</strong><br>
-    <span style="color: #ffc107; font-size: 0.9em;">🟡 В работе</span>
-  </div>
-
-  <div style="background: white; border-left: 5px solid #ff69b4; padding: 15px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); flex: 1; min-width: 150px;">
-    <span style="color: #a9a9a9; font-size: 0.8em; text-transform: uppercase;">Покрытие</span><br>
-    <strong style="color: #d63384; font-size: 1.5em;">91%</strong><br>
-    <span style="color: #28a745; font-size: 0.9em;">✅ Отлично</span>
-  </div>
-
-  <div style="background: white; border-left: 5px solid #ff69b4; padding: 15px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); flex: 1; min-width: 150px;">
-    <span style="color: #a9a9a9; font-size: 0.8em; text-transform: uppercase;">Баги</span><br>
-    <strong style="color: #d63384; font-size: 1.5em;">3</strong><br>
-    <span style="color: #dc3545; font-size: 0.9em;">🔴 Критичные</span>
-  </div>
-
-</div>
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Pytest](https://img.shields.io/badge/Tests-Pytest-0A9EDC?logo=pytest&logoColor=white)](https://pytest.org/)
+[![GitHub Actions](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)](https://github.com/features/actions)
+[![License](https://img.shields.io/badge/License-WTFPL-red.svg)](LICENSE)
+[![Vibe](https://img.shields.io/badge/Vibe-Checked%20✅-pink.svg)](#)
 
 ---
 
-## 🖼️ Мем-Галерея (Pain & Joy)
+## 📖 О проекте
 
-<div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; margin-top: 30px;">
+**The Meme Vault** — это не просто консольный CRUD, это **цифровая капсула для сохранения культурного наследия интернета**. Мы собираем мемы, чтобы они не были потеряны в пучине вечности.
 
-  <!-- Мем 1 -->
-  <div style="background: white; border-radius: 12px; overflow: hidden; width: 300px; box-shadow: 0 10px 20px rgba(255, 105, 180, 0.2); border: 1px solid #ffe4e1;">
-    <img src="https://i.imgflip.com/4/7eh4hh.jpg" alt="Мем про фронтенд" style="width: 100%; height: 200px; object-fit: cover;">
-    <div style="padding: 15px;">
-      <h4 style="color: #d63384; margin: 0 0 10px 0;">Верстка корзины</h4>
-      <p style="color: #666; font-size: 0.9em; margin: 0;">"Когда перенес кнопку на 1 пиксель вправо, и весь дизайн наконец-то сошелся"</p>
-    </div>
-  </div>
-
-  <!-- Мем 2 -->
-  <div style="background: white; border-radius: 12px; overflow: hidden; width: 300px; box-shadow: 0 10px 20px rgba(255, 105, 180, 0.2); border: 1px solid #ffe4e1;">
-    <img src="https://i.imgflip.com/4/1tkrs4.jpg" alt="Мем про базу данных" style="width: 100%; height: 200px; object-fit: cover;">
-    <div style="padding: 15px;">
-      <h4 style="color: #d63384; margin: 0 0 10px 0;">Миграции БД</h4>
-      <p style="color: #666; font-size: 0.9em; margin: 0;">"Страх. Ужас. Паника. Команда `DROP TABLE users;` на проде"</p>
-    </div>
-  </div>
-
-  <!-- Мем 3 -->
-  <div style="background: white; border-radius: 12px; overflow: hidden; width: 300px; box-shadow: 0 10px 20px rgba(255, 105, 180, 0.2); border: 1px solid #ffe4e1;">
-    <img src="https://i.imgflip.com/4/3v3v5p.jpg" alt="Мем про код-ревью" style="width: 100%; height: 200px; object-fit: cover;">
-    <div style="padding: 15px;">
-      <h4 style="color: #d63384; margin: 0 0 10px 0;">Code Review</h4>
-      <p style="color: #666; font-size: 0.9em; margin: 0;">"Коллега: «Я добавил новый эндпоинт». Я: «А тесты написал?» Коллега: 😶"</p>
-    </div>
-  </div>
-
-  <!-- Мем 4 -->
-  <div style="background: white; border-radius: 12px; overflow: hidden; width: 300px; box-shadow: 0 10px 20px rgba(255, 105, 180, 0.2); border: 1px solid #ffe4e1;">
-    <img src="https://i.imgflip.com/4/5u8p7p.jpg" alt="Мем про дедлайн" style="width: 100%; height: 200px; object-fit: cover;">
-    <div style="padding: 15px;">
-      <h4 style="color: #d63384; margin: 0 0 10px 0;">Дедлайн по спринту</h4>
-      <p style="color: #666; font-size: 0.9em; margin: 0;">"Мы успеем сделать всё до релиза!" - сказал Product Owner за 2 дня до релиза."</p>
-    </div>
-  </div>
-
-</div>
-
-<br>
+Проект создан для отработки навыков:
+- 🔍 **Анализа** (какой мем достоин сохранения?);
+- 📐 **Проектирования** (как не запутаться в куче словарей);
+- 🧪 **Тестирования** (чтобы `delete` никогда не удалял не то);
+- 🚀 **Автоматизации** (CI/CD для проверки, что мемы на месте).
 
 ---
 
-## 🧠 Технологический стек (без шуток)
+## ✨ Функциональный арсенал
 
-| Слой | Технологии | Зачем используем? |
+| № | Что делаем? | Метод | Особенность реализации |
+|---|---|---|---|
+| 1 | Сохранить шедевр | `add_meme(title, url)` | Валидация на дубликаты (мем не должен повторяться) |
+| 2 | Устроить смотрины | `get_all_memes()` | Возвращает красивый отсортированный список |
+| 3 | Отправить в архив | `delete_meme(title)` | Ищет по точному совпадению (без сентиментов) |
+| 4 | Найти иголку в стоге | `search_meme(keyword)` | Поиск по подстроке (регистронезависимый) |
+| 5 | Очистить историю | `clear_vault()` | Полный сброс (использовать с осторожностью!) |
+
+---
+
+## 🛠️ Технологический стек
+
+| Слой | Технология | Назначение |
 | :--- | :--- | :--- |
-| **Frontend** | `React 18`, `Tailwind CSS`, `Framer Motion` | Быстрый и «живой» интерфейс. |
-| **Backend** | `Python 3.11`, `Django REST`, `PostgreSQL` | Надежная серверная логика. |
-| **Инфраструктура** | `Docker`, `Nginx`, `GitHub Actions` | Автоматический деплой (CI/CD). |
+| **Core** | `Python 3.12` | Чистый и понятный код (без магии) |
+| **Testing** | `Pytest` + `Coverage` | Тесты — наше всё |
+| **CI/CD** | `GitHub Actions` | Каждый коммит проверяется автоматически |
+| **Linter** | `Ruff` / `Flake8` | Код должен быть красивым |
+| **Формат данных** | `JSON` (в будущем) | Для персистентности (пока in-memory) |
 
 ---
 
-## 🗺️ Дорожная карта (Roadmap)
+## 🏗️ Архитектура (C4 — Level 1: Context)
 
-<div style="background: white; padding: 20px; border-radius: 10px; border: 1px dashed #ffb6c1;">
+```mermaid
+flowchart LR
+    User([👤 Мемолог])
+    App[🤡 The Meme Vault
+Python CLI]
+    Memory[(🗃️ In-Memory Storage
+List of Dicts)]
+    CI[🤖 GitHub Actions]
 
-- [x] **Спринт 1-5:** Базовая авторизация и каталог.
-- [x] **Спринт 6-10:** Корзина и фильтры.
-- [x] **Спринт 11-15:** Оплата картой и интеграция с СДЭК.
-- [ ] **Спринт 16-20:** Бонусная система. *(в процессе)*
-- [ ] **Спринт 21:** Глобальный запуск. 🚀
-
-</div>
-
-<br>
-
-<div style="text-align: center; color: #a9a9a9; font-size: 0.8em;">
-  <em>Сделано с ❤️ и большой долей самоиронии. 2024 год.</em>
-</div>
-
-</div>
+    User -->|Загружает мемы| App
+    App -->|Читает/Пишет| Memory
+    CI -->|Запускает тесты| App
+    CI -.->|Отчет о покрытии| User
